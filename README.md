@@ -1,8 +1,8 @@
 # Supersecret for Claude
 
-Describe a tool your team needs, and Claude builds it as an internal web app in your company's [Supersecret](https://www.supersecret.ai) workspace, behind your company's sign-in. The plugin connects Claude to that workspace and teaches it to make well-designed apps that follow your company's standards.
+Describe a tool your team needs, and Claude builds it as an internal web app in your company's Supersecret workspace, behind your company's sign-in. The plugin connects Claude to that workspace and teaches it to make well-designed apps that follow your company's standards.
 
-You need a Supersecret account in a workspace on platform.supersecret.ai.
+You need a Supersecret account in a workspace on Supersecret's hosted platform.
 
 ## What you can ask
 
@@ -27,11 +27,11 @@ Add Supersecret from Claude's plugin directory. Claude then asks you to sign in 
 | `improve-an-app` | Changes an app you already have |
 | `app-design` | The design guidance the other skills use |
 | `app-reviewer` | A reviewer that checks an app's screens before it is handed over |
-| Supersecret connection | A remote MCP server at `https://platform.supersecret.ai/mcp` |
+| Supersecret connection | Supersecret's remote MCP server |
 
 ## The data it sends
 
-Nothing in the plugin runs on your computer: it holds written guidance and one connection. It connects to one address, `https://platform.supersecret.ai/mcp`.
+Nothing in the plugin runs on your computer: it holds written guidance and one connection. It connects to one address, Supersecret's MCP server.
 
 When Claude uses a Supersecret tool, it sends what that tool needs, which can include:
 
@@ -44,15 +44,14 @@ Supersecret sends back your workspace's standards and the apps, code, logs and a
 
 Everything runs with the permissions of the Supersecret account you sign in with. What is stored in a workspace is handled under your company's agreement with Supersecret, where your company is the controller and Supersecret its processor.
 
-- [Privacy policy](https://www.supersecret.ai/privacy)
-- [Terms of use](https://www.supersecret.ai/terms)
+The privacy policy and terms of use are linked from the plugin's page in the directory.
 
 To stop sending data, remove the plugin or disconnect Supersecret in Claude.
 
 ## Help
 
-Write to [hello@supersecret.ai](mailto:hello@supersecret.ai) or use the [contact page](https://www.supersecret.ai/contact).
+Use the support link on the plugin's page in the directory, or the contact page on Supersecret's website.
 
 ## License
 
-Proprietary. See [LICENSE](LICENSE).
+Proprietary. See the LICENSE file.

@@ -19,8 +19,8 @@ together:
 ```
 
 **Widgets.** Use the native element when the design allows. When you build
-your own, follow its pattern in the WAI-ARIA Authoring Practices
-(w3.org/WAI/ARIA/apg/patterns):
+your own, follow its pattern in the WAI-ARIA Authoring Practices Guide
+(APG):
 
 | Widget | Must have |
 |---|---|
