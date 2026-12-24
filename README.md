@@ -14,16 +14,9 @@ You need a Supersecret account in a workspace on platform.supersecret.ai.
 
 New apps come back as a link. Changes to an app other people already use go to a preview first, and go live only when you say so.
 
-## Install
+## Get started
 
-In Claude Code:
-
-```
-/plugin marketplace add Supersecret-Technologies/claude-plugin
-/plugin install supersecret@supersecret
-```
-
-Claude then asks you to sign in to Supersecret in your browser. The plugin contains no keys or passwords.
+Add Supersecret from Claude's plugin directory. Claude then asks you to sign in to Supersecret in your browser. The plugin contains no keys or passwords.
 
 ## What is in it
 
@@ -33,12 +26,12 @@ Claude then asks you to sign in to Supersecret in your browser. The plugin conta
 | `make-an-app` | Builds a new app from a short request or a spreadsheet |
 | `improve-an-app` | Changes an app you already have |
 | `app-design` | The design guidance the other skills use |
-| `app-reviewer` | An agent that checks an app's screens before it is handed over |
+| `app-reviewer` | A reviewer that checks an app's screens before it is handed over |
 | Supersecret connection | A remote MCP server at `https://platform.supersecret.ai/mcp` |
 
 ## The data it sends
 
-The plugin runs no code on your computer: it has no hooks, scripts or local servers. It connects to one address, `https://platform.supersecret.ai/mcp`.
+Nothing in the plugin runs on your computer: it holds written guidance and one connection. It connects to one address, `https://platform.supersecret.ai/mcp`.
 
 When Claude uses a Supersecret tool, it sends what that tool needs, which can include:
 
@@ -54,7 +47,7 @@ Everything runs with the permissions of the Supersecret account you sign in with
 - [Privacy policy](https://www.supersecret.ai/privacy)
 - [Terms of use](https://www.supersecret.ai/terms)
 
-To stop sending data, uninstall the plugin or disconnect Supersecret in Claude's settings.
+To stop sending data, remove the plugin or disconnect Supersecret in Claude.
 
 ## Help
 

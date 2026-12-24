@@ -8,7 +8,7 @@ These are the defaults. If the company's standards (`supersecret_guide`, topic
 row, a chip, an empty state, where the logo goes), build theirs instead and
 keep the rest.
 
-## The shell (every page)
+## The page frame (every page)
 
 ```html
 <body>
@@ -139,7 +139,7 @@ header's primary button moves into `.action-bar` at the bottom of the page.
 </ul>
 
 <!-- Time: --at is 0 to 1 along the line. <i> a moment (.danger, .warning,
-     .later), i.now today, <span> a label. The list below says it in words -->
+     .later), with class now it is today, <span> a label. The list below says it in words -->
 <div class="track" role="img" aria-label="Two renewals in March, one in May">
   <i class="now" data-label="Today" style="--at: 0.05"></i>
   <i class="warning" style="--at: 0.12"></i><i style="--at: 0.7"></i>
@@ -190,8 +190,8 @@ header's primary button moves into `.action-bar` at the bottom of the page.
 </table>
 ```
 
-Chips: `.chip` (neutral), `.chip.success`, `.chip.warning`, `.chip.danger`,
-`.chip.info`. Always a word. Buttons: `.btn.primary` (one per screen), `.btn`
+Chips: `.chip` (neutral), or with `.success`, `.warning`, `.danger` or `.info`
+added. Always a word. Buttons: `.btn.primary` (one per screen), `.btn`
 (ordinary), `.btn.quiet` (row actions), `.btn.danger` (destructive, never the
 default).
 
@@ -227,5 +227,5 @@ Rules that hold for all of them:
 - If they gave data, the app opens with it. If not, the empty state is the
   first thing they see, and it must be good (`references/imagine.md`, "The first
   open").
-- One place needs no `.app-nav`: leave it out of the shell. Two to four places
+- One place needs no `.app-nav`: leave it out of the frame. Two to four places
   are all in it. A filter is a `.seg`, not a page.

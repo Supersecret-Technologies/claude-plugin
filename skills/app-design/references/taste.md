@@ -30,7 +30,7 @@ well with the words changed, the shape is still missing.
 | something with a next step | the next step large, what is done and what is ahead small around it | `h1.answer`, `.group.later` |
 | words people read | a measured column, generous line height, nothing beside it | `.prose` |
 | places or slots | a small plan or a week grid, each cell the size of what it stands for | your own, in `app.css` |
-| people and what they do | the names set large, one per line, details muted | `.list.open` |
+| people and what they do | the names set large, one per line, details muted | `.list` with `.open` |
 
 Never decorate instead. If no signature fits, large type and good order carry
 the page by themselves, and that is a fine result.
@@ -42,7 +42,7 @@ the page by themselves, and that is a fine result.
 - **Uneven space.** Much more room above a group than inside it. The top of
   the page can breathe; rows should be close.
 - **Lines before boxes.** Separate with space first, a hairline second, a box
-  last. `.list.open` has no box. At most one boxed thing on a screen, and it
+  last. A `.list` with `.open` has no box. At most one boxed thing on a screen, and it
   is the one people act in.
 - **Use the desktop.** A wide screen is not a phone with margins. When there
   is a second thing worth seeing at the same time (a summary, the form, a key),
@@ -63,7 +63,7 @@ the page by themselves, and that is a fine result.
 - Say each fact once. The header has the app's name, the title has the answer,
   a heading names its part, and the rows under it have no chip that repeats
   it. A date at the start of a row is not written out again in the row.
-- Keep a number and its unit on one line (`340&nbsp;kWh`), and the title to
+- Keep a number and its unit on one line (a non-breaking space in "340 kWh"), and the title to
   one or two lines on a desktop, three at most on a phone.
 - A line of reading text is 45 to 70 characters. A title breaks into even
   lines, and never leaves one word alone.

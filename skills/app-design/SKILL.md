@@ -59,7 +59,7 @@ So this skill is the default look, not the look. In practice:
   list row or an empty state looks): build those their way, in `app.css`, and
   use the patterns here only for what they do not cover.
 - **The company's rule conflicts with a rule here** (for example "most apps
-  don't show the logo" against the shell's header logo, or "light and dark must
+  don't show the logo" against the header logo here, or "light and dark must
   both work"): theirs wins. Do not average the two.
 - **The company has its own pre-deploy checklist:** run it first, then "The
   bar" below for whatever it does not cover.
@@ -89,7 +89,7 @@ re-decide it.
    and add it to the app as `ui.css`, unchanged.
    Put anything app-specific in `app.css`. An unchanged `ui.css` is what keeps
    apps in one family and lets a later session replace it with a newer one.
-3. Start every page from the shell in `references/patterns.md`.
+3. Start every page from the page frame in `references/patterns.md`.
 
 If the workspace serves its own `_supersecret/ui.css` (the guide's `ui` topic
 will say so), link that instead and do not copy this one.
@@ -105,7 +105,7 @@ app and belongs to none. For a new app, have the plan from make-an-app
   to compare, a bar in each row (`.bars`); the number that decides, huge
   (`.figure`); totals, one line of figures (`.facts`); places or slots, a
   small plan of the real thing; people, their names set large
-  (`.list.open`).
+  (`.list` with `.open`).
 - **Loud:** the result, never the input. What people came to find out is the
   largest thing on the first screen, from the first open. Fields are small,
   few and beside or under it, with the usual answer already chosen; a value
@@ -278,6 +278,6 @@ Then, before every hand-over:
 - `references/visual-loop.md`: how to build, look, critique and fix, and when to stop. Read it first.
 - `references/imagine.md`: how a one-line request becomes an app worth showing: the scene, the idea, the first open, moving around. Read it before any new app.
 - `references/taste.md`: how to decide a look that is not generic. Read it before any new screen.
-- `references/patterns.md`: the page shell and the layout for each kind of app. Read the one you need.
+- `references/patterns.md`: the page frame and the layout for each kind of app. Read the one you need.
 - `references/app-notes.md`: the goal and style card to save with every app.
 - `references/accessibility.md`: the accessibility and device rules, and how to check them in real browsers. Read it before building anything interactive (menus, dialogs, drag and drop, a canvas) and before every hand-over.

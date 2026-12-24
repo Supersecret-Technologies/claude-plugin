@@ -103,7 +103,7 @@ Use a browser signed into the workspace to run the checks below on the app or it
 1. **Scan every state.** Open each screen and each popup (menu, dialog,
    picker, filter) and run axe-core on it, or Lighthouse's accessibility
    audit. The React starter has an accessibility test that runs axe on the
-   screens in `npm test`; add your screens to it. Zero violations.
+   screens with the app's other tests; add your screens to it. Zero violations.
 2. **Keyboard only.** Tab from the top of each screen: every stop has a ring,
    the order follows the page, everything is reachable, Escape closes the
    innermost popup, and focus comes back after a dialog closes.
@@ -111,9 +111,8 @@ Use a browser signed into the workspace to run the checks below on the app or it
 4. **Light, dark, high contrast.** Edges, selected states and focus still show.
 5. **Two browser engines at least.** Chrome, and Safari or Firefox.
 
-With Playwright, one script covers 1–5: launch `chromium`, `firefox` and
-`webkit`; use `colorScheme`, `forcedColors: "active"`, `reducedMotion`,
-`hasTouch` and a 375px viewport; inject `axe.min.js` with `addScriptTag` and
-call `axe.run()`; press Tab and read `document.activeElement`. Load each state
-on a fresh page (`goto("about:blank")` first): a single-page app keeps what
-the last step left open.
+A browser test can cover 1–5 in Chromium, Firefox and WebKit (`webkit` is
+Safari's engine): set the colour scheme, forced colours, reduced motion, touch
+and a 375px viewport, run axe-core on the page, then press Tab and read which
+element has focus. Load each state on a fresh page (go to a blank page first):
+a single-page app keeps what the last step left open.
