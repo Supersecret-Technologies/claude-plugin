@@ -1,7 +1,6 @@
 ---
 name: app-design
-description: >-
-  Apply workspace branding, layout patterns and accessibility checks when creating or changing a visible Supersecret interface. Consult the company guide for questions about workspace design standards.
+description: Apply workspace branding, layout patterns and accessibility checks when creating or changing a visible Supersecret interface. Consult the company guide for questions about workspace design standards.
 ---
 
 # App design
@@ -9,7 +8,7 @@ description: >-
 A Supersecret app should look like a designer made it, in the company's brand,
 and like every other app in the workspace. You get there by composing, not by
 inventing: the brand kit gives the company's colours, fonts and shapes,
-`assets/ui.css` turns them into a full set of tokens and components, and `references/patterns.md` gives the
+the starters' `ui.css` turns them into a full set of tokens and components, and `references/patterns.md` gives the
 layout for each kind of app.
 
 ## Company standards come first
@@ -85,8 +84,9 @@ re-decide it.
    there, linked. Do not read `ui.css` whole, send it or rewrite it; the parts
    are in `references/patterns.md` and the starter's README. The AI assistant
    starter (`agent-sqlite-node`) has a complete design of its own: build with
-   its parts and do not add this file. For an app without a starter, copy
-   `assets/ui.css` from this skill into the app as `ui.css`, unchanged.
+   its parts and do not add this file. For an app without a starter, read
+   it with `supersecret_template_get` (name `static-page`, paths `["ui.css"]`)
+   and add it to the app as `ui.css`, unchanged.
    Put anything app-specific in `app.css`. An unchanged `ui.css` is what keeps
    apps in one family and lets a later session replace it with a newer one.
 3. Start every page from the shell in `references/patterns.md`.
@@ -275,7 +275,6 @@ Then, before every hand-over:
 
 ## Files in this skill
 
-- `assets/ui.css`: the stylesheet. The starters have it; copy it only into an app without one.
 - `references/visual-loop.md`: how to build, look, critique and fix, and when to stop. Read it first.
 - `references/imagine.md`: how a one-line request becomes an app worth showing: the scene, the idea, the first open, moving around. Read it before any new app.
 - `references/taste.md`: how to decide a look that is not generic. Read it before any new screen.

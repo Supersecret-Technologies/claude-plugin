@@ -32,7 +32,7 @@ Claude then asks you to sign in to Supersecret in your browser. The plugin conta
 | `get-started` | Shows which workspace you are in and your apps, and suggests a first one |
 | `make-an-app` | Builds a new app from a short request or a spreadsheet |
 | `improve-an-app` | Changes an app you already have |
-| `app-design` | The design guidance and stylesheet the other skills use |
+| `app-design` | The design guidance the other skills use |
 | `app-reviewer` | An agent that checks an app's screens before it is handed over |
 | Supersecret connection | A remote MCP server at `https://platform.supersecret.ai/mcp` |
 

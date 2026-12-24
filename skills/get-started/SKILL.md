@@ -1,7 +1,6 @@
 ---
 name: get-started
-description: >-
-  Orient someone who just connected Supersecret, list their available apps, or suggest a first app for their team. A specific request to create or change an app goes directly to the corresponding skill.
+description: Orient someone who just connected Supersecret, list their available apps, or suggest a first app for their team. A specific request to create or change an app goes directly to the corresponding skill.
 ---
 
 # Get started

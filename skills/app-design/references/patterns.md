@@ -1,6 +1,6 @@
 # Patterns
 
-Every class here is defined in `assets/ui.css`. Compose these; add to
+Every class here is defined in the starters' `ui.css`. Compose these; add to
 `app.css` only what a pattern truly lacks.
 
 These are the defaults. If the company's standards (`supersecret_guide`, topic

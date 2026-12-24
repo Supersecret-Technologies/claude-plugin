@@ -15,7 +15,7 @@ Not doing: invoicing, e-signing
 
 ## Style card
 Company standards: followed (their tokens, pill buttons, no logo in the header); ui.css fills the rest
-Stylesheet: ui.css from the Supersecret plugin, unchanged (version 2), company values mapped in app.css
+Stylesheet: ui.css from the Supersecret starter, unchanged (version 2), company values mapped in app.css
 Pattern: tracker (list first, form in a side sheet)
 Signature: the next 90 days as a line, each renewal marked on it
 Kindness: the sentence for the meeting, ready to copy

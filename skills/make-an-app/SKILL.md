@@ -1,7 +1,6 @@
 ---
 name: make-an-app
-description: >-
-  Build a new internal app in a connected Supersecret workspace: a tracker, poll, calculator, checklist, or app based on an attached spreadsheet. Also use it when someone describes, in any words, something their team keeps doing, forgetting or arguing about and wants "something" or "a thing" for it that they will use again: they mean an app they can open and share, not a list or a text in the chat, also when nothing needs saving. Use improve-an-app for changes to an existing app.
+description: Build a new internal app in a connected Supersecret workspace, such as a tracker, poll, calculator, checklist, or app based on an attached spreadsheet. Also use it when someone describes, in any words, something their team keeps doing, forgetting or arguing about and wants "something" or "a thing" for it that they will use again. They mean an app they can open and share, not a list or a text in the chat, also when nothing needs saving. Use improve-an-app for changes to an existing app.
 ---
 
 # Make an app

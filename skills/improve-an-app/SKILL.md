@@ -1,7 +1,6 @@
 ---
 name: improve-an-app
-description: >-
-  Inspect, fix, or extend an existing Supersecret app. Use for requests about usage, release history, feedback, previews, or a change to an app someone already runs.
+description: Inspect, fix, or extend an existing Supersecret app. Use for requests about usage, release history, feedback, previews, or a change to an app someone already runs.
 ---
 
 # Improve an app
