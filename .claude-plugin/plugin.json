@@ -6,6 +6,17 @@
   "displayName": "Supersecret",
   "homepage": "https://www.supersecret.ai",
   "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "internal-tools",
+    "app-builder",
+    "no-code",
+    "business-apps",
+    "dashboards",
+    "trackers",
+    "forms",
+    "spreadsheets"
+  ],
+  "license": "LicenseRef-Proprietary",
   "name": "supersecret",
   "privacyPolicyUrl": "https://www.supersecret.ai/privacy",
   "repository": "https://github.com/Supersecret-Technologies/claude-plugin",
