@@ -1,16 +1,15 @@
 {
-  "name": "supersecret",
-  "displayName": "Supersecret",
-  "version": "1.4.0",
-  "description": "Build and improve your company's internal apps on Supersecret. Connects to your Supersecret workspace and teaches the assistant to make well-designed apps from a one-sentence request.",
   "author": {
-    "name": "Supersecret",
-    "url": "https://www.supersecret.ai"
+    "name": "Supersecret"
   },
+  "description": "Build and improve your company's internal apps on Supersecret. Connects to your Supersecret workspace and teaches the assistant to make well-designed apps from a one-sentence request.",
+  "displayName": "Supersecret",
   "homepage": "https://www.supersecret.ai",
-  "repository": "https://github.com/Supersecret-Technologies/claude-plugin",
   "icon": "./assets/icon.png",
-  "supportUrl": "https://www.supersecret.ai/contact",
+  "name": "supersecret",
   "privacyPolicyUrl": "https://www.supersecret.ai/privacy",
-  "termsOfServiceUrl": "https://www.supersecret.ai/terms"
+  "repository": "https://github.com/Supersecret-Technologies/claude-plugin",
+  "supportUrl": "https://www.supersecret.ai/contact",
+  "termsOfServiceUrl": "https://www.supersecret.ai/terms",
+  "version": "1.4.1"
 }

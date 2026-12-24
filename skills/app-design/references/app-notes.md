@@ -10,7 +10,7 @@ Keep it short: it is a card, not a diary. Replace it each time; do not append.
 Who: the sales team (about 12 people)
 Job: see which contracts renew soon and who owns them
 Success: nobody misses a renewal. Watch the button `mark-renewed`.
-Scene: Liis, Monday 9:00, before the sales meeting: which ones do I raise today? Should feel: certain
+Scene: Sam, Monday 9:00, before the sales meeting: which ones do I raise today? Should feel: certain
 Not doing: invoicing, e-signing
 
 ## Style card
@@ -31,7 +31,7 @@ Extra decisions: rows ending within 30 days sort first
 
 ## Next
 - Offered: a warning 30 days before renewal (not answered yet)
-- Asked by Liis in a comment: export to a spreadsheet
+- Asked by Sam in a comment: export to a spreadsheet
 ```
 
 Rules:

@@ -46,8 +46,8 @@ header's primary button moves into `.action-bar` at the bottom of the page.
 <ul class="list">
   <li class="item">
     <div class="item-main">
-      <strong>Nordic Freight AS</strong>
-      <span class="muted">Liis Tamm · renews 3 March</span>
+      <strong>Acme Freight</strong>
+      <span class="muted">Sam Sample · renews 3 March</span>
     </div>
     <span class="chip warning">Ending soon</span>
     <button class="btn quiet" data-track="mark-renewed">Mark renewed</button>
@@ -148,15 +148,15 @@ header's primary button moves into `.action-bar` at the bottom of the page.
 
 <!-- Amounts: --v is 0 to 1 of the largest; .is-key is the one that matters -->
 <ul class="bars">
-  <li class="is-key"><span>Nordic Freight</span><span class="bar" style="--v: 1"></span><span>€ 12 400</span></li>
-  <li><span>Port Services</span><span class="bar" style="--v: 0.4"></span><span>€ 4 960</span></li>
+  <li class="is-key"><span>Acme Freight</span><span class="bar" style="--v: 1"></span><span>€ 12 400</span></li>
+  <li><span>Acme Storage</span><span class="bar" style="--v: 0.4"></span><span>€ 4 960</span></li>
 </ul>
 
 <!-- A row in an open list (hairlines, no box): the day, the name, how it ends -->
 <ul class="list open">
   <li class="item">
     <time class="when" datetime="2027-03-03"><b>3</b> Mar</time>
-    <div class="item-main"><strong>Nordic Freight AS</strong><span class="muted">Liis Tamm</span></div>
+    <div class="item-main"><strong>Acme Freight</strong><span class="muted">Sam Sample</span></div>
     <div class="item-side"><strong>in 12 days</strong><span class="muted">€ 12 400</span></div>
   </li>
 </ul>
@@ -182,8 +182,8 @@ header's primary button moves into `.action-bar` at the bottom of the page.
 <table class="table">
   <thead><tr><th>Company</th><th>Owner</th><th class="num">Value</th><th>Status</th></tr></thead>
   <tbody><tr>
-    <td data-label="Company">Nordic Freight AS</td>
-    <td data-label="Owner">Liis Tamm</td>
+    <td data-label="Company">Acme Freight</td>
+    <td data-label="Owner">Sam Sample</td>
     <td data-label="Value" class="num">€ 12 400</td>
     <td data-label="Status"><span class="chip success">Active</span></td>
   </tr></tbody>

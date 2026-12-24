@@ -15,7 +15,7 @@ a tile) gets one `aria-label` sentence, or screen readers read the pieces run
 together:
 
 ```jsx
-<button className="card" aria-label="Book the venue, due tomorrow, 3 of 5 checked, for Mari Kask">
+<button className="card" aria-label="Book the venue, due tomorrow, 3 of 5 checked, for Sam Sample">
 ```
 
 **Widgets.** Use the native element when the design allows. When you build
