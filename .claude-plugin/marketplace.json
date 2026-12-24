@@ -1,0 +1,14 @@
+{
+  "name": "supersecret",
+  "description": "The Supersecret plugin for Claude",
+  "owner": {
+    "name": "Supersecret"
+  },
+  "plugins": [
+    {
+      "name": "supersecret",
+      "source": "./",
+      "description": "Build and improve your company's internal apps on Supersecret."
+    }
+  ]
+}
