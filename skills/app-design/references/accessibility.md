@@ -12,11 +12,8 @@ never below WCAG 2.2 AA.
 **Names.** Every input has a `<label>`. Every icon-only button has an
 `aria-label` that names the action. A button that holds a whole item (a card,
 a tile) gets one `aria-label` sentence, or screen readers read the pieces run
-together:
-
-```jsx
-<button className="card" aria-label="Book the venue, due tomorrow, 3 of 5 checked, for Sam Sample">
-```
+together, such as `aria-label="Book the venue, due tomorrow, 3 of 5 checked,
+for Sam Sample"` on the card's button.
 
 **Widgets.** Use the native element when the design allows. When you build
 your own, follow its pattern in the WAI-ARIA Authoring Practices Guide

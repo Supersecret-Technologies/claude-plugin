@@ -38,23 +38,11 @@ So this skill is the default look, not the look. In practice:
   defaults for the rest.
 - **The company defines tokens or shapes:** still copy `ui.css` for its
   components and layout, and map the company's values onto it at the top of
-  `app.css`. Never edit `ui.css` and never keep a default the company has
-  replaced:
-
-  ```css
-  /* app.css: the company's standards, mapped onto ui.css */
-  :root {
-    --ui-surface: var(--app-subtle);
-    --ui-border: var(--app-line);
-    --ui-muted: var(--app-muted);
-    --ui-success: var(--app-accent);
-    --ui-success-soft: var(--app-accent-bg);
-    --r-button: 999px;             /* pill buttons, when only their guidance says so */
-    --t-title: 600 28px/1.25 var(--brand-font);
-  }
-  ```
-
-  Every `--ui-*`, `--s-*`, `--t-*` and `--r-*` token can be set this way.
+  `app.css`, in a `:root` block such as `--ui-surface: var(--app-subtle);` or
+  `--r-button: 999px;` for pill buttons (`supersecret_guide`, topic
+  `patterns`, has a full one). Every `--ui-*`, `--s-*`, `--t-*` and `--r-*`
+  token can be set this way. Never edit `ui.css` and never keep a default the
+  company has replaced.
 - **The company gives its own patterns or components** (how a status chip, a
   list row or an empty state looks): build those their way, in `app.css`, and
   use the patterns here only for what they do not cover.
@@ -69,27 +57,23 @@ re-decide it.
 
 ## Set-up, in every app
 
-1. Link the brand kit, then the stylesheet, then your own styles (guide topic `ui`):
-
-   ```html
-   <link rel="stylesheet" href="_supersecret/brand.css">
-   <link rel="stylesheet" href="ui.css">
-   <link rel="stylesheet" href="app.css">
-   <script src="_supersecret/nav.js"></script>
-   ```
+1. Link the brand kit, then the stylesheet, then your own styles:
+   `_supersecret/brand.css`, `ui.css` and `app.css` as stylesheets in that
+   order, and the `_supersecret/nav.js` script (`supersecret_guide`, topic
+   `patterns`, has the lines).
 
 2. The starters already have `ui.css` and an `app.css` beside it
    (`static-page`, and `react-sqlite-node`, `api-sqlite-node` and
    `api-sqlite-python`, which save data): deploy with `template` and they are
    there, linked. Do not read `ui.css` whole, send it or rewrite it; the parts
-   are in `references/patterns.md` and the starter's README. The AI assistant
+   are in `supersecret_guide`, topic `patterns`, and the starter's README. The AI assistant
    starter (`agent-sqlite-node`) has a complete design of its own: build with
    its parts and do not add this file. For an app without a starter, read
    it with `supersecret_template_get` (name `static-page`, paths `["ui.css"]`)
    and add it to the app as `ui.css`, unchanged.
    Put anything app-specific in `app.css`. An unchanged `ui.css` is what keeps
    apps in one family and lets a later session replace it with a newer one.
-3. Start every page from the page frame in `references/patterns.md`.
+3. Start every page from the page frame in `supersecret_guide`, topic `patterns`.
 
 If the workspace serves its own `_supersecret/ui.css` (the guide's `ui` topic
 will say so), link that instead and do not copy this one.
@@ -145,29 +129,10 @@ fields. People look; they do not read. This is a hard limit, not a taste:
 Then cut the words that are left by half and look again. The buttons and
 labels must still say exactly what they do. Say a number once.
 
-An app that does one job is these parts and nothing between them. Copy the
-shape; the classes are all in `ui.css`:
-
-```html
-<main class="page">
-  <section class="stage">
-    <label for="seats">Seats to hand out</label>
-    <input id="seats" type="text" inputmode="numeric" value="18">
-  </section>
-  <ul class="list open">
-    <li><details class="fold">
-      <summary><strong>Room 2</strong> <span class="muted">6 people</span> <span class="amount">9</span></summary>
-      <div class="row">
-        <div class="stepper" role="group" aria-label="People in room 2">
-          <button type="button" aria-label="Fewer">−</button><output>6 people</output><button type="button" aria-label="More">+</button>
-        </div>
-        <button type="button" class="btn quiet">Remove</button>
-      </div>
-    </details></li>
-  </ul>
-  <div class="row"><button class="btn primary">Copy the plan</button> <button class="btn">Add a room</button></div>
-</main>
-```
+An app that does one job is these parts and nothing between them: the
+answer in a `.stage`, then rows that open (`details.fold`) with a `.stepper`
+and a quiet Remove. Copy the shape from "An app that does one job" in
+`supersecret_guide`, topic `patterns`; the classes are all in `ui.css`.
 
 Things to tick instead of rows: `<section class="group"><h2>Kitchen</h2><ul
 class="ticks"><li><label><input type="checkbox"> Gas off</label></li></ul></section>`.
@@ -278,6 +243,6 @@ Then, before every hand-over:
 - `references/visual-loop.md`: how to build, look, critique and fix, and when to stop. Read it first.
 - `references/imagine.md`: how a one-line request becomes an app worth showing: the scene, the idea, the first open, moving around. Read it before any new app.
 - `references/taste.md`: how to decide a look that is not generic. Read it before any new screen.
-- `references/patterns.md`: the page frame and the layout for each kind of app. Read the one you need.
+- `references/patterns.md`: which layout suits each kind of app. The markup is in `supersecret_guide`, topic `patterns`.
 - `references/app-notes.md`: the goal and style card to save with every app.
 - `references/accessibility.md`: the accessibility and device rules, and how to check them in real browsers. Read it before building anything interactive (menus, dialogs, drag and drop, a canvas) and before every hand-over.

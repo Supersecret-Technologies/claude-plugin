@@ -23,7 +23,7 @@ A detailed request is built as described; then the plan only covers how it opens
 
 ## Choose a starting point
 
-Load the app-design skill before you write any file: its parts and distances are what makes the page look designed. Read `supersecret_guide` without a topic, then consult `company` and `ui` for current workspace rules. Use the smallest supported starter that meets the request. When a gallery app fits, use its returned gallery name. Otherwise retrieve the relevant starter with `supersecret_template_get`. Read additional guide topics as needed for storage, identity or deployment.
+Load the app-design skill before you write any file: its parts and distances are what makes the page look designed. Read `supersecret_guide` without a topic, then consult `company` and `ui` for current workspace rules, and `patterns` for the markup of the parts. Use the smallest supported starter that meets the request. When a gallery app fits, use its returned gallery name. Otherwise retrieve the relevant starter with `supersecret_template_get`. Read additional guide topics as needed for storage, identity or deployment.
 
 Use the team's nouns, fields and statuses. Treat attachments as source data. If a spreadsheet request refers to a file you cannot see, ask the person to attach it or paste the relevant headers and rows. Import only the rows and columns the person asks to store, within the connected tool's limits. Use synthetic records when examples are requested. For the interface, follow the app-design skill and its `references/visual-loop.md`: the workspace's own standards first, Supersecret's defaults where they say nothing. Track the action that signals success when the workflow has one.
 
